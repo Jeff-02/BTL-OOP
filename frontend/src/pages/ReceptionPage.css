@@ -1,0 +1,191 @@
+/* --- Layout Chính --- */
+.page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.app-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: var(--shadow);
+}
+
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Container cho từng bước --- */
+.step-container {
+    background: var(--bg-white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 600px; /* Giới hạn chiều rộng cho đẹp */
+}
+
+.step-container.wide {
+    max-width: 1000px; /* Bước chọn dịch vụ cần rộng hơn */
+}
+
+/* --- Các thành phần UI --- */
+h2 {
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.highlight {
+    color: var(--danger-color);
+}
+
+/* --- Form & Input --- */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* --- Danh sách & Card --- */
+.booking-list {
+    margin-bottom: 2rem;
+}
+
+.booking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.booking-item:last-child {
+    border-bottom: none;
+}
+
+/* --- Grid Layout cho Dịch vụ (Bước 2) --- */
+.service-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Chia đôi màn hình 50-50 */
+    gap: 2rem;
+}
+
+.card {
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+.card.bg-light {
+    background-color: #f9f9f9;
+}
+
+.list-group {
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto; /* Tạo thanh cuộn nếu danh sách dài */
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.empty-text {
+    text-align: center;
+    color: #999;
+    padding: 20px 0;
+}
+
+.summary {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 2px solid var(--border-color);
+    text-align: right;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+/* --- Bước 3: Phân công --- */
+.assignment-item {
+    margin-bottom: 1rem;
+}
+
+.assignment-item label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.assignment-item select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+/* --- Nút bấm (Buttons) --- */
+.btn {
+    padding: 10px 20px;
+    border-radius: 4px;
+    color: white;
+    font-weight: 500;
+}
+
+.btn-small {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+}
+
+.btn-primary { background-color: var(--primary-color); }
+.btn-primary:hover { background-color: var(--primary-hover); }
+
+.btn-success { background-color: var(--success-color); }
+.btn-danger { background-color: var(--danger-color); }
+.btn-secondary { background-color: var(--secondary-color); }
+
+.btn-text {
+    background: none;
+    color: var(--primary-color);
+    text-decoration: underline;
+    padding: 0;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.divider {
+    text-align: center;
+    margin: 1rem 0;
+    color: #999;
+    font-size: 0.9rem;
+}
